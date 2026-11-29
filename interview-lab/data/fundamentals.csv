@@ -1,0 +1,8 @@
+factor,release,observation,unit,change,comparison,transmission,source
+AI investment,2026-10-21,34.91,USD bn Meta capex incl finance leases,,2026Q3,서버와 데이터센터 발주로 연결되는 투자 수요의 대용치,https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/
+GPU,2026-11-17,107.6,USD bn NVIDIA data center sales,110,YoY %,GPU와 네트워킹을 포함한 가속 연산 지출 대용치,https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/
+HBM supplier,2026-10-28,104.6155,KRW tn SK hynix sales,31.89,QoQ %,HBM 공급사의 전체 매출로 메모리 사이클 점검 HBM 단독 매출과 구분,https://news.skhynix.com/en/q3-2026-business-results/
+Foundry,2026-11-10,586.89,NTD bn TSMC October sales,59.7,YoY %,선단 공정 주문과 파운드리 가동률의 대용치,https://pr.tsmc.com/english/news/3349
+Packaging,2026-10-26,1.990557,USD bn Amkor net sales,0.18,YoY %,조립 및 테스트 매출로 GPU 수요가 후공정까지 확산됐는지 점검,https://ir.amkor.com/news-releases/news-release-details/amkor-technology-reports-financial-results-third-quarter-2026
+Data center,2026-10-28,533,USD mn Equinix annualized gross bookings,35,YoY %,계약 증가가 향후 상면 및 연결 매출로 전환될 가능성,https://investor.equinix.com/news-events/press-releases/detail/1128/equinix-reports-third-quarter-results-and-raises-2026
+Power,2026-11-24,14.27,US cents/kWh September commercial,2.5,YoY %,전력비가 데이터센터 마진과 입지에 영향 개별 장기계약은 다름,https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_es1a

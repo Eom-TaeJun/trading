@@ -1,0 +1,5 @@
+asset,date,annual_pct,definition,source
+BUIDL,2026-11-24,3.76,7D APY read date vendor observation date not shown,https://bitcompare.net/ko/tokenized-treasuries
+USDY,2026-11-19,3.7502,issuer APY via RWAWeekly,https://rwaweekly.io/tools/tokenised-treasury-yield-calculator/?fund=buidl
+SGOV,2026-11-25,3.91,30-day SEC yield iShares,https://www.blackrock.com/us/individual/products/314116/ishares-0-3-month-treasury-bond-etf-sgov
+13-week bill,2026-11-23,4.283,auction investment rate CUSIP 912797WC7 discount rate 4.180%,https://yielddocket.com/treasury-auctions/13-week-bill/
