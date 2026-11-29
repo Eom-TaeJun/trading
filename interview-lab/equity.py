@@ -31,10 +31,10 @@ def gmv(c, expected_over_aversion=None):
         start=w[ids]/w[ids].sum()
     raise RuntimeError('GMV did not pass KKT tolerance')
 
-def hrp(c):
+def hrp(c, method="average"):
     sd=np.sqrt(c.diagonal())
     corr=np.clip(c/np.outer(sd,sd),-1,1)
-    ids=leaves_list(linkage(squareform(np.sqrt((1-corr)/2),checks=False),method='average'))
+    ids=leaves_list(linkage(squareform(np.sqrt((1-corr)/2),checks=False),method=method))
     w=np.ones(len(c))
     def risk(i):
         v=1/c.diagonal()[i];v/=sum(v)

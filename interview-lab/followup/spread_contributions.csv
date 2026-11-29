@@ -1,0 +1,13 @@
+ticker,asof,median_30d_full_spread_pct,url,target_weight,weighted_full_bp
+ZJAN,2026-11-25,0.18,https://www.innovatoretfs.com/etf/default.aspx?ticker=ZJAN,0.0833,1.4994
+ZFEB,2026-10-26,0.15,https://www.innovatoretfs.com/etf/?ticker=zfeb,0.0833,1.2495
+ZMAR,2026-11-19,0.14,https://www.innovatoretfs.com/etf/default.aspx?ticker=ZMAR,0.0833,1.1662000000000001
+ZAPR,2026-11-27,0.29,https://www.innovatoretfs.com/etf/default.aspx?ticker=zapr,0.0833,2.4156999999999997
+ZMAY,2026-11-06,0.26,https://www.innovatoretfs.com/etf/?ticker=zmay,0.0833,2.1658
+ZJUN,2026-11-20,0.18,https://www.innovatoretfs.com/etf/?ticker=zjun,0.0833,1.4994
+ZJUL,2026-11-25,0.2,https://www.innovatoretfs.com/etf/?ticker=zjul,0.0833,1.666
+ZAUG,2026-11-25,0.32,https://www.innovatoretfs.com/etf/?ticker=zaug,0.0833,2.6656
+ZSEP,2026-11-25,0.14,https://www.innovatoretfs.com/etf/default.aspx?ticker=zsep,0.0834,1.1676000000000002
+ZOCT,2026-11-27,0.11,https://www.innovatoretfs.com/etf/default.aspx?ticker=zoct,0.0834,0.9174
+ZNOV,2026-11-24,0.11,https://www.innovatoretfs.com/etf/default.aspx?ticker=ZNOV,0.0834,0.9174
+ZDEK,2026-11-25,0.11,https://www.innovatoretfs.com/etf/default.aspx?ticker=ZDEK,0.0834,0.9174
